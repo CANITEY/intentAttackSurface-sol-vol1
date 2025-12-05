@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/headerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hextree PoC"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="8dp"
+            android:background="#EEEEEE" />
+
+        <!-- Scrollable area -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <!-- Left column (odds) -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <Button android:id="@+id/flag1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag1"/>
+                    <Button android:id="@+id/flag3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag3"/>
+                    <Button android:id="@+id/flag5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag5"/>
+                    <Button android:id="@+id/flag7" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag7"/>
+                    <Button android:id="@+id/flag9" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag9"/>
+                    <Button android:id="@+id/flag11" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag11"/>
+                    <Button android:id="@+id/flag13" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag13"/>
+                    <Button android:id="@+id/flag15" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag15"/>
+                    <Button android:id="@+id/flag17" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag17"/>
+                    <Button android:id="@+id/flag19" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag19"/>
+                    <Button android:id="@+id/flag21" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag21"/>
+                    <Button android:id="@+id/flag23" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag23"/>
+                    <Button android:id="@+id/flag25" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag25"/>
+                    <Button android:id="@+id/flag27" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag27"/>
+                    <Button android:id="@+id/flag29" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag29"/>
+                    <Button android:id="@+id/flag31" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag31"/>
+                    <Button android:id="@+id/flag33" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag33"/>
+                    <Button android:id="@+id/flag35" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag35"/>
+                    <Button android:id="@+id/flag37" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag37"/>
+                    <Button android:id="@+id/flag39" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag39"/>
+                    <Button android:id="@+id/flag41" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag41"/>
+                </LinearLayout>
+
+                <!-- Right column (evens) -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <Button android:id="@+id/flag2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag2"/>
+                    <Button android:id="@+id/flag4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag4"/>
+                    <Button android:id="@+id/flag6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag6"/>
+                    <Button android:id="@+id/flag8" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag8"/>
+                    <Button android:id="@+id/flag10" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag10"/>
+                    <Button android:id="@+id/flag12" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag12"/>
+                    <Button android:id="@+id/flag14" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag14"/>
+                    <Button android:id="@+id/flag16" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag16"/>
+                    <Button android:id="@+id/flag18" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag18"/>
+                    <Button android:id="@+id/flag20" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag20"/>
+                    <Button android:id="@+id/flag22" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag22"/>
+                    <Button android:id="@+id/flag24" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag24"/>
+                    <Button android:id="@+id/flag26" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag26"/>
+                    <Button android:id="@+id/flag28" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag28"/>
+                    <Button android:id="@+id/flag30" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag30"/>
+                    <Button android:id="@+id/flag32" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag32"/>
+                    <Button android:id="@+id/flag34" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag34"/>
+                    <Button android:id="@+id/flag36" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag36"/>
+                    <Button android:id="@+id/flag38" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag38"/>
+                    <Button android:id="@+id/flag40" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="flag40"/>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
